@@ -36,17 +36,17 @@ However for `arm` you can try:
 `  ant -DPLATFORM=default -DJAM.PLATFORM=arm-linux`
 
 (check in Configuration/platform for other alternatives than arm-linux).
-In the event of failures look in the  `build/`''platform''`/log` directory, 
+In the event of failures look in the  `build/`_platform_`/log` directory, 
 e.g. `build/pc-awt/log` or `build/arm-linux/log`. One commmon problem is that 
-your cross-compiler has a different name; you can fix that in the `Configuration/cpu/`''cpu'' file.
+your cross-compiler has a different name; you can fix that in the `Configuration/cpu/`_cpu_ file.
 
-Once the build is completed, you'll find the binaries in the `release/`''platform'' directory.
+Once the build is completed, you'll find the binaries in the `release/`_platform_ directory.
 Example:
 
 `ant -DPLATFORM=pc`
 
 would create it files in directory `release/pc/`, so the command to
-run Mika is `./release/bin/mika` ''parameters''...
+run Mika is `./release/bin/mika` _parameters_...
 
 (to be continued)  .. .
 
