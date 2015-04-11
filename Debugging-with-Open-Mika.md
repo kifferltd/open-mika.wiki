@@ -1,4 +1,4 @@
-# Debugging with Mika
+# Debugging with Open Mika
 
 Mika can optionally be built with JDWP support. To enable JDWP support you need to either add the following to your {{{onfiguration/platform/}}}_foo_ file:  
 `JDWP = true` ;  
