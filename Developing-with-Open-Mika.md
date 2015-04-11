@@ -1,4 +1,4 @@
-# Developing with Mika
+# Developing with Open Mika
 
 ## Using Mika in Eclipse
 
