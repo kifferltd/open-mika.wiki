@@ -5,12 +5,12 @@
 By default Mika is built with the following file layout:
 * `bin/`
   * `mika` (the executable)
- * `lib/`
-   * `mika/`
-     * `wre.jar` (the class libraries)
-     * various configuration files etc.
-     * `ext/`
-       * extension libraries, e.g. microedition-io.jar
+* `lib/`
+  * `mika/`
+    * `wre.jar` (the class libraries)
+    * various configuration files etc.
+    * `ext/`
+     * extension libraries, e.g. microedition-io.jar
 
 This "traditional" layout is very convenient for small Linux systems: you can just unpack the `bin` and `lib` 
 directories into `/usr/local` or `/usr` (or even just `/`!) and hey presto, `mika` is on your `PATH` and the remaining files are in a place which seems logical. For test purposes you can install the `bin` and `lib` 
