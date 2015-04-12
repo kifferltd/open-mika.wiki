@@ -1,6 +1,6 @@
 # Developing with Open Mika
 
-## Using Mika to run projets in an IDE
+## Using Mika to run projects in an IDE
 
 By default Mika is built with the following file layout:
 * `bin/`
