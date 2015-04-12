@@ -1,30 +1,36 @@
 # Developing with Open Mika
 
-## Using Mika in Eclipse
+## Using Mika to run projets in an IDE
 
-_Note: the "eclipse" version of Mika is really just a Mika build which "fakes" a standard JRE. It can probably be used with other Java IDEs as well, not just Eclipse ..._
+By default Mika is built with the following file layout:
+* `bin/`
+  * `mika` (the executable)
+ * `lib/`
+   * `mika/`
+     * `wre.jar` (the class libraries)
+     * various configuration files etc.
+     * `ext/`
+       * extension libraries, e.g. microedition-io.jar
 
-There is a special Mika distribution for use with eclipse. You can install this on your machine and add it as an installed JRE in eclipse. You can then set Mika as the jre to use for a project (to compile against and to run on).
+This "traditional" layout is very convenient for small Linux systems: you can just unpack the `bin` and `lib` 
+directories into `/usr/local` or `/usr` (or even just `/`!) and hey presto, `mika` is on your `PATH` and the remaining files are in a place which seems logical. For test purposes you can install the `bin` and `lib` 
+directories under your home directory, so long as the two directories are side-by-side Mika will be able to find its class libraries.
 
-**Important Note: This package is only useable on x86 linux machines. It will not work on Windows systems! **
+When developing Java code which will be executed on Mika it is a really good idea to use the Mika libraries at compile time (so you will see immediately if you try to step outside Mika's profile) and at execution time when running tests.  You can do this by registering Mika with your IDE as an "Alternative JRE"; however the IDE will then expect Mika to have the same layout as an Oracle JRE, which is a little different.  Under the `java-blah-blah/jre` directory the Oracle JREs have this structure:
+* `bin/`
+  * `java` (the executable)
+  * other executables
+* `lib/`
+  * `rt.jar` (the class libraries)
+  * various configuration files, libraries etc.
+  * `ext/`
+    * extension libraries, e.g. icedtea-sound.jar
 
-### Installing mika:
+If `-DLAYOUT=jre` is passed to the ant build task, Mika will be built using this layout and with the necessary changes to file names (`mika` -> `java`, `wre.jar` -> `rt.jar`). This should be enough to persuade your IDE to accept Open Mika for use as an "Alternative JRE" which can be used in a Run Configuration. Tested on Eclipse and IntelliJ, on Eclipse select "Standard VM" in the _Installed JREs -> Add_ dialogue.
 
-Download the latest version of `mika-eclipse` from [http://www.k-embedded-java.com/mika/eclipse/]. Untar the `mika-eclipse-x.y.z.tar.gz` file on your filesystem. To install mika as a JRE in eclipse:
+**Important Note: This is only applicable to x86 linux machines. It will not work on Windows systems! **
 
-   1. From the menu bar, select Window > Preferences.
-   2. In the left pane, expand the Java category and select Installed JREs.
-   3. Click the Add... button. The Create JRE dialog opens.
-   4. In the JRE type field, select "Standard VM" from the drop-down list.
-   5. In the JRE name field, type a name for the new JRE definition. All JREs of the same type must have a unique name. We recommend you use Mika.x.y-z as name.
-   6. In the JRE home directory field, type or click Browse to select the path to the `mika-x.y-z` directory, which contains the bin and lib directories of Mika. Eclipse will check this automatically to make sure it is a valid path.
-   7. Click OK when you are done.
-
-Mika will be listed next to all other installed JREs.
-
-For a project which should run on Mika, you need to tell the Java compiler to produce code for a 1.4 VM. Right-click on the project in the explorer and select "Properties > Java compiler". Enable project specific settings, set "JDK Compliance" to 1.4, and use the default compliance settings for this level. To run on Mika, go to the JRE tab of the "Run..." menu, select "Alternate JRE", and pick Mika from the pop-up list of "Installed JREs".
-
-These instructions are based on the Eclipse 3.1 help pages. They might be different for later versions of eclipse. Please read the Eclipse help topic "Adding a new JRE definition" and related topics for more details .
+If you get a java.lang.ClassFormatError when trying to run your project in Mika, you probably need to set the project compiler compliance level (Eclipse: _Preferences -> Java -> Compiler_) or project language level (IntelliJ: `Project settings -> Project`) to 1.4.
 
 
 
