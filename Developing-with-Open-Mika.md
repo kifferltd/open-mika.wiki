@@ -30,7 +30,7 @@ If `-DLAYOUT=jre` is passed to the ant build task, Mika will be built using this
 
 **Important Note: This is only applicable to x86 linux machines. It will not work on Windows systems! **
 
-If you get a java.lang.ClassFormatError when trying to run your project in Mika, you probably need to set the project compiler compliance level (Eclipse: _Preferences -> Java -> Compiler_) or project language level (IntelliJ: `Project settings -> Project`) to 1.4.
+If you get a java.lang.ClassFormatError when trying to run your project in Mika, you probably need to set the project compiler compliance level (Eclipse: _Preferences -> Java -> Compiler_) or project language level (IntelliJ: _Project settings -> Project_) to 1.4.
 
 
 
