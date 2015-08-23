@@ -1,6 +1,6 @@
 # LICENSE.txt file for Mika
 
-Parts of the Mika source code are derived from the Wonka project, and are copyright Punch Telematix. Other parts have been developed by Chris Gray trading as /k/ Embedded Java Solutions or bu Kiffer Ltd. Both the Punch Telematix portions (since 10 July 2007) and the /k/ Embedded Java Solutions and Kiffer Ltd portions are licensed under the Mika BSD License, see below. This license applies to all files marked as being copyright Punch Telematix, /k/ Embedded Java Solutions, Kiffer Ltd or ACUNIA NV.
+Parts of the Mika source code are derived from the Wonka project, and are copyright Punch Telematix. Other parts have been developed by Chris Gray trading as /k/ Embedded Java Solutions or by Kiffer Ltd. Both the Punch Telematix portions (since 10 July 2007) and the /k/ Embedded Java Solutions and Kiffer Ltd portions are licensed under the Mika BSD License, see below. This license applies to all files marked as being copyright Punch Telematix, /k/ Embedded Java Solutions, Kiffer Ltd or ACUNIA NV.
 
 Parts of the class libraries are taken from the GNU Classpath project, and are covered by the Classpath license (GPL + exception). This applies to the following files: 
  * vm-cmp/security/provider/any/java/java/security/cert/CertPath.java
